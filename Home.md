@@ -16,6 +16,7 @@ yo vuespfx
 | 0.9.0 | Initial version with Web Part support |
 | 0.9.1 | Small bug fixes |
 | 0.9.2 | Web part's scss has been removed |
+| 0.9.3 | only Test name works (appeared in 0.9.2) |
 
 ## NPM Package
 [https://www.npmjs.com/package/generator-vuespfx](https://www.npmjs.com/package/generator-vuespfx)
