@@ -20,6 +20,7 @@ yo vuespfx
 | 0.9.4 | Updated to use SPFx generator v 1.5.1 |
 | 1.0.0 | Support of SPFx Extensions is added |
 | 1.0.3 | Fix: NPM package misses subgenerators |
+| 1.0.4 | Fix: generator works incorrectly with case-sensitive file systems |
 
 ## NPM Package
 [https://www.npmjs.com/package/generator-vuespfx](https://www.npmjs.com/package/generator-vuespfx)
